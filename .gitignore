@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.vscode/
+.venv/
+# Datos sensibles o pesados
+planta032025.csv
+Metodología de armado.docx
