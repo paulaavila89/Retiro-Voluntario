@@ -1,0 +1,13 @@
+data/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.venv/
+.DS_Store
+.git
+.gitignore
+README.md
+docker-compose.yml
+

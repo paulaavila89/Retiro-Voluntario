@@ -4,7 +4,6 @@ services:
     ports:
       - "8888:8888"
     volumes:
-      - ./:/app
-    command: ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--IdentityProvider.token=", "--allow-root"]
-
-
+      - "./data:/home/jovyan/data"
+      - "./Retiro Voluntario_pau_DOCKER (para trabajar en notebook dentro del contenedor).ipynb:/home/jovyan/Retiro Voluntario_pau_DOCKER (para trabajar en notebook dentro del contenedor).ipynb"
+    command: ["jupyter","lab","--ip=0.0.0.0","--port=8888","--no-browser","--ServerApp.token=","--allow-root"]
